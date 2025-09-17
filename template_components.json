@@ -1,0 +1,281 @@
+{
+  "colors": {
+    "natural_neutrals": [
+      "champagne",
+      "mocha mousse", 
+      "cashew milk",
+      "camel",
+      "mushroom",
+      "dove gray",
+      "oyster white",
+      "stone",
+      "pewter"
+    ],
+    "earth_tones": [
+      "rust",
+      "olive",
+      "sienna", 
+      "sage"
+    ],
+    "jewel_tones": [
+      "emerald",
+      "forest green",
+      "viridian",
+      "sapphire blue",
+      "navy",
+      "midnight",
+      "burgundy",
+      "cardinal red",
+      "garnet",
+      "amethyst",
+      "plum"
+    ],
+    "metallics": [
+      "rose gold",
+      "copper",
+      "bronze",
+      "antique brass",
+      "platinum",
+      "gunmetal",
+      "silver"
+    ],
+    "modern_trending": [
+      "tea rose",
+      "periwinkle",
+      "frog green",
+      "icy blue",
+      "martini olive",
+      "coral"
+    ],
+    "fantasy_colors": [
+      "cybergem",
+      "golden terra",
+      "moonlight silver",
+      "electric blue",
+      "neon coral",
+      "prismatic"
+    ]
+  },
+  
+  "materials": [
+    "silk",
+    "wool", 
+    "cotton",
+    "velvet",
+    "chiffon",
+    "leather",
+    "satin",
+    "linen",
+    "cashmere",
+    "organza",
+    "tulle",
+    "crepe",
+    "knit",
+    "brocade",
+    "taffeta"
+  ],
+  
+  "garments": {
+    "tops": [
+      "blouse",
+      "top", 
+      "camisole",
+      "shirt",
+      "turtleneck"
+    ],
+    "dresses": [
+      "dress",
+      "gown",
+      "slip dress",
+      "midi dress",
+      "cocktail dress",
+      "evening gown"
+    ],
+    "bottoms": [
+      "skirt",
+      "trousers",
+      "pants",
+      "cigarette pants"
+    ],
+    "outerwear": [
+      "blazer",
+      "jacket", 
+      "vest",
+      "coat",
+      "cardigan",
+      "trench coat"
+    ],
+    "one_piece": [
+      "jumpsuit",
+      "bodysuit"
+    ],
+    "cultural": [
+      "qipao",
+      "sari",
+      "kimono",
+      "hanbok",
+      "dirndl",
+      "chuba"
+    ]
+  },
+  
+  "styles": [
+    "fitted",
+    "flowing",
+    "tailored", 
+    "structured",
+    "draped",
+    "asymmetrical",
+    "minimalist",
+    "sleeveless",
+    "cropped",
+    "high-waisted",
+    "longline",
+    "slim",
+    "wide-leg",
+    "off-the-shoulder",
+    "modern",
+    "vintage",
+    "contemporary"
+  ],
+  
+  "details": {
+    "buttons": [
+      "pearl buttons",
+      "crystal buttons", 
+      "metallic buttons",
+      "mother-of-pearl buttons",
+      "covered buttons",
+      "vintage buttons",
+      "ornate buttons"
+    ],
+    "embellishments": [
+      "beaded patterns",
+      "golden threading",
+      "crystal accents",
+      "sequin details",
+      "embroidered motifs",
+      "floral embroidery",
+      "geometric embroidery",
+      "intricate embroidery",
+      "silver threading",
+      "pearl details",
+      "rhinestone trim",
+      "metallic threading",
+      "jeweled accents"
+    ],
+    "textures": [
+      "subtle ruching",
+      "dramatic ruching", 
+      "ribbed texture",
+      "cable knit texture",
+      "smooth finish",
+      "matte finish",
+      "glossy finish",
+      "textured weave",
+      "subtle sheen",
+      "layered panels",
+      "tiered layers",
+      "quilted texture",
+      "pleated details"
+    ],
+    "construction": [
+      "bias-cut silhouette",
+      "A-line silhouette",
+      "fitted silhouette",
+      "flowing silhouette", 
+      "structured construction",
+      "draped construction",
+      "tailored fit",
+      "relaxed fit",
+      "belted waist",
+      "cinched waist",
+      "empire waist",
+      "wrap style"
+    ],
+    "necklines": [
+      "cowl neckline",
+      "plunging neckline",
+      "one-shoulder design",
+      "off-shoulder design",
+      "scoop neckline",
+      "boat neckline",
+      "halter neckline",
+      "crew neckline",
+      "high neckline",
+      "sweetheart neckline"
+    ],
+    "sleeves": [
+      "puffed sleeves",
+      "bell sleeves",
+      "cap sleeves",
+      "three-quarter sleeves",
+      "long sleeves", 
+      "sleeveless design",
+      "flutter sleeves",
+      "bishop sleeves",
+      "balloon sleeves",
+      "fitted sleeves"
+    ],
+    "edges": [
+      "ruffled edges",
+      "scalloped edges",
+      "raw edges",
+      "hemmed edges",
+      "fringed edges",
+      "lace trim",
+      "piped edges",
+      "rolled edges",
+      "contrast trim",
+      "feathered edges"
+    ],
+    "decorative": [
+      "bow detail",
+      "ribbon accent",
+      "sash detail",
+      "cascade detail",
+      "waterfall draping",
+      "asymmetrical detail",
+      "contrast piping",
+      "decorative stitching",
+      "cutout details",
+      "wrap details"
+    ],
+    "slits": [
+      "side slit",
+      "thigh-high slit", 
+      "front slit",
+      "back slit",
+      "high slit",
+      "subtle slit",
+      "center slit"
+    ]
+  },
+  
+  "compatibility_rules": {
+    "high_compatibility": {
+      "silk": ["pearl buttons", "crystal accents", "flowing silhouette", "cowl neckline"],
+      "wool": ["cable knit texture", "structured construction", "tailored fit"],
+      "velvet": ["crystal accents", "golden threading", "rich embellishments"],
+      "leather": ["structured construction", "metallic buttons", "asymmetrical detail"],
+      "chiffon": ["flowing silhouette", "draped construction", "layered panels"]
+    },
+    "style_preferences": {
+      "photorealistic": {
+        "colors": ["navy", "charcoal", "ivory", "burgundy", "emerald", "sage"],
+        "materials": ["silk", "wool", "cotton", "leather"],
+        "details": ["buttons", "textures", "construction"]
+      },
+      "fantasy_elegant": {
+        "colors": ["amethyst", "rose gold", "sapphire blue", "prismatic", "moonlight silver"],
+        "materials": ["silk", "velvet", "chiffon", "organza"],
+        "details": ["embellishments", "decorative", "construction"]
+      },
+      "modern_realistic": {
+        "colors": ["dove gray", "sage", "ivory", "navy", "copper", "tea rose"],
+        "materials": ["cotton", "linen", "wool", "silk"],
+        "details": ["textures", "construction", "decorative"]
+      }
+    }
+  }
+}

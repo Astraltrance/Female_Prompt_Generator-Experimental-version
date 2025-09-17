@@ -1,0 +1,147 @@
+{
+  "templates": {
+    "single_garment": {
+      "A1": {
+        "pattern": "wearing a [COLOR] [MATERIAL] [GARMENT] with [DETAIL]",
+        "description": "Basic single-detail garment",
+        "complexity": "simple",
+        "use_cases": ["everyday", "casual", "professional"]
+      },
+      "A2": {
+        "pattern": "wearing a [COLOR] [MATERIAL] [GARMENT] with [DETAIL] and [DETAIL2]",
+        "description": "Enhanced dual-detail garment", 
+        "complexity": "medium",
+        "use_cases": ["formal", "elegant", "special_occasion"]
+      },
+      "A3": {
+        "pattern": "wearing a [STYLE] [COLOR] [MATERIAL] [GARMENT] with [CONSTRUCTION]",
+        "description": "Style and construction focused",
+        "complexity": "medium", 
+        "use_cases": ["fashion_forward", "detailed", "professional"]
+      },
+      "A4": {
+        "pattern": "dressed in a [COLOR] [MATERIAL] [GARMENT] [EMBELLISHMENT] with [NECKLINE]",
+        "description": "Formal elegance template",
+        "complexity": "high",
+        "use_cases": ["formal", "gala", "evening_wear"]
+      }
+    },
+    
+    "two_piece": {
+      "B1": {
+        "pattern": "wearing a [COLOR] [MATERIAL] [GARMENT] and [COLOR2] [MATERIAL2] [GARMENT2]",
+        "description": "Basic two-piece coordination",
+        "complexity": "medium",
+        "use_cases": ["professional", "coordinated", "versatile"]
+      },
+      "B2": {
+        "pattern": "wearing a [COLOR] [MATERIAL] [GARMENT] with [DETAIL] paired with [COLOR2] [MATERIAL2] [GARMENT2]",
+        "description": "Detailed top, simple bottom",
+        "complexity": "medium",
+        "use_cases": ["business_casual", "balanced_look", "versatile"]
+      },
+      "B3": {
+        "pattern": "wearing [COLOR] [MATERIAL] [GARMENT] [CONSTRUCTION] and [COLOR2] [MATERIAL2] [GARMENT2] with [DETAIL]",
+        "description": "Balanced detail distribution", 
+        "complexity": "high",
+        "use_cases": ["fashion_forward", "complex_styling", "editorial"]
+      }
+    },
+    
+    "layered": {
+      "C1": {
+        "pattern": "wearing a [COLOR] [MATERIAL] [GARMENT] [STYLE] over a [COLOR2] [MATERIAL2] [GARMENT2]",
+        "description": "Classic layering",
+        "complexity": "medium",
+        "use_cases": ["professional", "sophisticated", "seasonal"]
+      },
+      "C2": {
+        "pattern": "wearing a [COLOR] [MATERIAL] [GARMENT] with [DETAIL] layered over a [COLOR2] [MATERIAL2] [GARMENT2] with [NECKLINE]",
+        "description": "Detailed layering",
+        "complexity": "high",
+        "use_cases": ["complex_styling", "textural_interest", "editorial"]
+      }
+    },
+    
+    "cultural": {
+      "D1": {
+        "pattern": "wearing a traditional [COLOR] [MATERIAL] [CULTURAL_GARMENT] with [CULTURAL_DETAIL]",
+        "description": "Traditional cultural garments",
+        "complexity": "medium",
+        "use_cases": ["cultural", "traditional", "ceremonial"]
+      },
+      "D2": {
+        "pattern": "dressed in a [PERIOD] [COLOR] [MATERIAL] [GARMENT] with [PERIOD_DETAIL] and [CONSTRUCTION]",
+        "description": "Historical period accuracy",
+        "complexity": "high", 
+        "use_cases": ["historical", "period_piece", "vintage"]
+      }
+    },
+    
+    "fantasy": {
+      "E1": {
+        "pattern": "wearing a [FANTASY_COLOR] [MAGICAL_MATERIAL] [GARMENT] with [MAGICAL_DETAIL] and [EFFECT]",
+        "description": "Magical fantasy clothing",
+        "complexity": "high",
+        "use_cases": ["fantasy", "magical", "otherworldly"]
+      },
+      "E2": {
+        "pattern": "dressed in [CYBERPUNK_COLOR] [TECH_MATERIAL] [FUTURISTIC_GARMENT] with [TECH_DETAIL]",
+        "description": "Cyberpunk futuristic aesthetics",
+        "complexity": "high",
+        "use_cases": ["cyberpunk", "futuristic", "sci_fi"]
+      }
+    }
+  },
+  
+  "template_selection": {
+    "by_style": {
+      "Photorealistic": ["A1", "A3", "B1", "B2", "C1"],
+      "Digital Painting": ["A2", "A3", "B3", "C2"],
+      "Soft & Vintage": ["A1", "A4", "D2"],
+      "Stylized": ["A2", "E1", "E2"],
+      "Historical & Vintage": ["D1", "D2", "A4"],
+      "Fantasy & Elegant": ["E1", "A2", "A4"],
+      "Modern Realistic": ["A1", "A3", "B1", "B2", "B3", "C1", "C2"],
+      "Cultural & Traditional": ["D1", "A4"]
+    },
+    
+    "by_complexity": {
+      "simple": ["A1", "B1"],
+      "medium": ["A2", "A3", "B2", "C1", "D1"],
+      "high": ["A4", "B3", "C2", "D2", "E1", "E2"]
+    },
+    
+    "by_use_case": {
+      "everyday": ["A1", "B1"],
+      "professional": ["A3", "B1", "B2", "C1"],
+      "formal": ["A2", "A4", "C2"],
+      "creative": ["E1", "E2", "B3"],
+      "cultural": ["D1", "D2"]
+    }
+  },
+  
+  "generation_rules": {
+    "garment_compatibility": {
+      "tops": ["blouse", "top", "camisole", "shirt", "turtleneck"],
+      "bottoms": ["skirt", "trousers", "pants", "cigarette pants"],
+      "outerwear": ["blazer", "jacket", "vest", "coat", "cardigan"],
+      "formal": ["gown", "evening gown", "cocktail dress"],
+      "one_piece": ["jumpsuit", "dress", "bodysuit"]
+    },
+    
+    "detail_categories": {
+      "embellishment_focused": ["embellishments", "decorative"],
+      "construction_focused": ["construction", "textures"],
+      "traditional_focused": ["buttons", "edges", "sleeves"],
+      "modern_focused": ["necklines", "slits", "decorative"]
+    },
+    
+    "color_harmony": {
+      "monochromatic": "same_color_family",
+      "complementary": "opposite_color_families", 
+      "analogous": "adjacent_color_families",
+      "neutral_accent": "neutral_with_accent_color"
+    }
+  }
+}
